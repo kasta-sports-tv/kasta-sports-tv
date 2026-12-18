@@ -485,7 +485,7 @@
     "name": "Nova Sport 6 🇨🇿",
     "group": "Спорт",
     "logo": "https://r2.thesportsdb.com/images/media/channel/logo/qnsmro1740774835.png",
-    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd?offsetSeconds=0",
+    "url": "http://185.188.188.233:80/NovaSport6/index.m3u8",
     "tvgId": "nova-sport6-cz"
   },
   {
