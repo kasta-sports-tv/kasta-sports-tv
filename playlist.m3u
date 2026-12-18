@@ -153,7 +153,7 @@ http://edge01.cdn.omxx.net/live/cz/cz/unit/nova_sport_4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="nova-sport5-cz" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/8q3uib1740774739.png",Nova Sport 5 🇨🇿
 http://185.188.188.234:80/NovaSport5/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="nova-sport6-cz" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/qnsmro1740774835.png",Nova Sport 6 🇨🇿
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd?offsetSeconds=0
+http://185.188.188.233:80/NovaSport6/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="nova-sport-bg" tvg-logo="https://kasta-sports-tv.pages.dev/logo/novaspbg.png",Nova Sport BG 🇧🇬
 https://ua.kasta-sports-tv.workers.dev/play/nl/novaspbg/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="one-il" tvg-logo="https://kasta-sports-tv.pages.dev/logo/one-1.png",ONE 1 🇮🇱
